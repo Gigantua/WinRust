@@ -185,7 +185,7 @@ Windows 11 tarzı çubukta pencereler, saat, ses düzeyi ve menüler bulunur. Ex
 | Kısayol | İşlev |
 |---|---|
 | Win+Ctrl+1/2/3 veya Win+&#96; | Masaüstleri arasında geçiş |
-| Win+1…9 | Çubuktaki ilgili uygulamayı açma |
+| Win+1…9,0 / Win+Shift+1…9,0 | Çubuktaki ilgili uygulamayı açma |
 | Win+D | Masaüstünü gösterme |
 | Win+I | Ayarlar’ı açma |
 | Win+E | Dosya yöneticisini açma |
@@ -252,7 +252,7 @@ Yalnızca dosya ve kısayol eklenir. Win+I ve çubuk menüleri WinRust Ayarları
 
 Başlat menüsündeki **WinRust Shortcuts** ile kayıtlı altı aracın (`rust-search`, `topbar`, `rust-explorer`, `rtaskmgr-win32`, `photoview`, `wiztree`) genel ve pencere içi kısayollarını görüntüleyip değiştirebilirsiniz. Tuş birleşimlerini kaydetme, çakışma denetimi, değişiklikleri anında uygulama ve varsayılanlara dönme desteklenir.
 
-Program dosyası, kısayol ve `%APPDATA%\WinRust\shortcuts.txt` eklenir. Standart Windows, iletişim kutusu ve kabuk kısayolları (`Ctrl+C`, `Ctrl+X`, `Ctrl+V`, `Ctrl+A`, `Esc`, `Shift+Delete`, `Alt+Tab`, `Win+1..9` vb.), `wintools`, `rust-settings` ve `rust-search` mod kısayolları bilinçli olarak bu dosyanın dışında tutulur.
+Program dosyası, kısayol ve `%APPDATA%\WinRust\shortcuts.txt` eklenir. Standart Windows, iletişim kutusu ve kabuk kısayolları (`Ctrl+C`, `Ctrl+X`, `Ctrl+V`, `Ctrl+A`, `Esc`, `Shift+Delete`, `Alt+Tab`, `Win+1..9,0 / Win+Shift+1..9,0` vb.), `wintools`, `rust-settings` ve `rust-search` mod kısayolları bilinçli olarak bu dosyanın dışında tutulur.
 
 ### debloat
 
@@ -380,7 +380,7 @@ Aynı bilgisayarda sürekli çalışan programlar, v0.5.7’de olay tabanlı iş
 
 [Discord topluluğunda](https://discord.gg/5H4r7kBsxP) diğer kullanıcılarla ve geliştiriciyle İngilizce veya Rusça sohbet edebilir, yardım alabilir, fikirlerinizi ve masaüstü düzeninizi paylaşabilirsiniz.
 
-- **Hata mı buldunuz veya bir özellik mi istiyorsunuz?** [Yeni bir kayıt açın](https://github.com/HuhDept/WinRust/issues/new). Windows sürümünüzü ve kurulu eklentileri belirtin. Sorun kurulumla ilgiliyse `%ProgramData%\plugin-launcher\install.log` dosyasının son kısmını ekleyin. İngilizce veya Rusça yazabilirsiniz.
+- **Hata mı buldunuz veya bir özellik mi istiyorsunuz?** [Yeni bir kayıt açın](https://github.com/HuhDept/WinRust/issues/new). Windows sürümünüzü ve kurulu eklentileri belirtin. Sorun kurulumla ilgiliyse `%ProgramData%\plugin-launcher\install.log`, `rs-shell` ile ilgiliyse `%LOCALAPPDATA%\rs-shell\log.txt` dosyasının son kısmını ekleyin. İngilizce veya Rusça yazabilirsiniz.
 - **Çekme isteklerinizi bekliyoruz.** Her çekme isteği (PR) tek bir düzeltme veya özellik içermelidir. Kodu derleyip test edin (`cargo test --workspace`). Çok sayıda farklı değişikliği birleştiren büyük PR’lar incelemesi zor olduğundan kapatılır.
 - **Çeviriler** kaynak kodda, `common/` içindeki `t!` ve `tf!` makrolarında yer alır. Yeni bir dili hem burada hem de her metinde tanımlamanız gerekir.
 
